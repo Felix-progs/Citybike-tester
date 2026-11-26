@@ -22,7 +22,9 @@ public class PriceCalculatorTests
     {
     const int Trip = 0;
 
+
     var result = _calculator.Calculate(Trip);
+    
    
     //Assert.NotEqual(PriceCalculator.UnlockFee, result);
     Assert.Equal(PriceCalculator.UnlockFee, result);
